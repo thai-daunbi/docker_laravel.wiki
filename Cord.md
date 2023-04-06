@@ -1,6 +1,6 @@
 ### image upload
 `if ($request->hasFile('image')) {
-            $post->image = $request->file('image');
+$post->image = $request->file('image');
             $imageName = $request->file('image')->getClientOriginalName();
             $request->file('image')->move(public_path('uploads'), $imageName);
             $post->image = 'uploads/' . $imageName;
